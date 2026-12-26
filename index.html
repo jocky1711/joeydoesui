@@ -17,7 +17,7 @@
 
 
 /* Slow, soft cursor spotlight — the normal mouse pointer remains visible */
-#cursor-glow{position:fixed;left:0;top:0;width:320px;height:320px;border-radius:50%;pointer-events:none;z-index:9998;opacity:0;transform:translate(-50%,-50%);background:rgba(232,69,69,.24);filter:blur(90px);will-change:left,top;transition:opacity .45s ease}
+#cursor-glow{position:fixed;left:0;top:0;width:220px;height:220px;border-radius:50%;pointer-events:none;z-index:9998;opacity:0;transform:translate(-50%,-50%);background:rgba(232,69,69,.24);filter:blur(70px);will-change:left,top;transition:opacity .45s ease}
 #cursor-glow.visible{opacity:1}
 #cursor-dot{position:fixed;left:0;top:0;width:10px;height:10px;border-radius:50%;background:var(--red);pointer-events:none;z-index:9999;transform:translate(-50%,-50%);opacity:0;box-shadow:0 0 12px rgba(232,69,69,.55);will-change:left,top,width,height;transition:opacity .35s ease,width .2s ease,height .2s ease}
 #cursor-dot.visible{opacity:1}
@@ -894,7 +894,7 @@ input:focus,textarea:focus{
 .proximity-glow::after{
   content:"";position:absolute;inset:0;border-radius:inherit;
   pointer-events:none;opacity:0;
-  background:radial-gradient(circle 94px at var(--glow-x,50%) var(--glow-y,50%),
+  background:radial-gradient(circle 128px at var(--glow-x,50%) var(--glow-y,50%),
     rgba(255,65,65,.82) 0%,
     rgba(232,69,69,.46) 34%,
     rgba(232,69,69,.13) 70%,
