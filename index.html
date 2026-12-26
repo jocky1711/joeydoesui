@@ -303,6 +303,21 @@ a,button{cursor:pointer}
   transition:border-color .25s ease, box-shadow .25s ease, background-color .25s ease, transform .25s ease!important;
 }
 </style>
+
+<style id="header-fade-up-entrance">
+.site-header{
+  opacity:0;
+  transform:translate3d(-50%,14px,0);
+  animation:header-fade-up .9s cubic-bezier(.22,1,.36,1) .12s forwards!important;
+}
+@keyframes header-fade-up{
+  from{opacity:0;transform:translate3d(-50%,14px,0)}
+  to{opacity:1;transform:translate3d(-50%,0,0)}
+}
+@media(prefers-reduced-motion:reduce){
+  .site-header{opacity:1;transform:translateX(-50%);animation:none!important}
+}
+</style>
 </head>
 <body>
   <div id="cursor-glow" aria-hidden="true"></div><div id="cursor-dot" aria-hidden="true"></div>
